@@ -11,7 +11,7 @@ export default function Home() {
   }
   return (
     <div className="flex flex-col items-center p-5 w-screen h-screen bg-white text-black">
-      <p className="text-6xl">Visible Title</p>
+      <p className="text-6xl">Changed title will result in failure of ci tests</p>
       <div className="w-full h-full flex flex-col items-center justify-center gap-4">
         <button className="bg-green-400 p-3 cursor-pointer rounded-2xl w-32 text-white" onClick={buttonClickFn}>Click</button>
         <button className="bg-violet-600 p-3 cursor-pointer rounded-2xl w-32 text-white" onClick={asyncCallFn}>async call</button>
